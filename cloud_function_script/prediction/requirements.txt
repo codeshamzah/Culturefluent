@@ -1,6 +1,6 @@
-requests==2.22.0
-tensorflow==2.4.0
+requests==2.32.4
+tensorflow==2.12.1
 google-cloud-storage==1.17.0
-opencv-python==4.1.0.25
+opencv-python==4.8.1.78
 h5py==2.10.0
-Flask==2.0.1
+Flask==3.1.3
